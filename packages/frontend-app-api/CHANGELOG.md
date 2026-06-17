@@ -1,5 +1,16 @@
 # @backstage/frontend-app-api
 
+## 0.16.5-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/filter-predicates@0.1.4-next.0
+  - @backstage/frontend-plugin-api@0.17.3-next.0
+  - @backstage/frontend-defaults@0.5.4-next.0
+  - @backstage/core-plugin-api@1.12.8-next.0
+  - @backstage/core-app-api@1.20.3-next.0
+
 ## 0.16.4
 
 ### Patch Changes
